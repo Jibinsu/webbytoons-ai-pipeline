@@ -1,0 +1,13 @@
+# Core
+requests>=2.31.0
+numpy>=1.24.0
+pillow>=10.0.0
+
+# Browser automation (Webtoons scraping)
+playwright>=1.42.0
+
+# PDF rendering
+pymupdf>=1.23.0
+
+# Optional but recommended for stability
+tqdm>=4.66.0
